@@ -1,0 +1,117 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &5033439463014237500
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3108795467725873593}
+  - component: {fileID: 5739507402028355732}
+  - component: {fileID: 7818871843414900949}
+  m_Layer: 0
+  m_Name: absoluteAvoid
+  m_TagString: Condition
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3108795467725873593
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5033439463014237500}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5739507402028355732
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5033439463014237500}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c844ceaba94d31c4caca60a33db5da33, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  initCount: 1
+  no: 0
+  stat:
+    att: 0
+    hp: 0
+    pdef: 0
+    mdef: 0
+    absorb: 0
+    critRate: 0
+    critDamage: 0
+    attackRange: 0
+    attackSpeed: 0
+    moveSpeed: 0
+    coolRdx: 0
+    expRange: 0
+    activeSlot: 0
+    passiveSlot: 0
+    projSize: 0
+    incDur: 0
+    reflDmg: 0
+    projRefl: 0
+    avoid: 1
+    dmgReduction: 0
+    projCount: 0
+    extraGold: 0
+    extraExp: 0
+  lStat:
+    att: 0
+    hp: 0
+    pdef: 0
+    mdef: 0
+    absorb: 0
+    critRate: 0
+    critDamage: 0
+    attackRange: 0
+    attackSpeed: 0
+    moveSpeed: 0
+    coolRdx: 0
+    expRange: 0
+    activeSlot: 0
+    passiveSlot: 0
+    projSize: 0
+    incDur: 0
+    reflDmg: 0
+    projRefl: 0
+    avoid: 0
+    dmgReduction: 0
+    projCount: 0
+    extraGold: 0
+    extraExp: 0
+  duration: 1
+  term: 0
+  isStun: 0
+  isCast: 0
+  addition: 1
+  color: {r: 1, g: 1, b: 1, a: 1}
+  activeCount: 0
+  level: 1
+--- !u!210 &7818871843414900949
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5033439463014237500}
+  m_Enabled: 1
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 10
+  m_SortAtRoot: 0

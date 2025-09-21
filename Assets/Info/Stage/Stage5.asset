@@ -1,0 +1,795 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bd51c0defafa21f479ffd6c15b21a7cb, type: 3}
+  m_Name: Stage5
+  m_EditorClassIdentifier: 
+  no: 4
+  image: {fileID: 21300000, guid: 25dfdea0a11eb0d40a0284084286a01b, type: 3}
+  field: {fileID: 3923350192012805971, guid: b5fb52f6e71b8c242b006695f776fc89, type: 3}
+  globalLightIntensity: 1
+  globalLightColor: {r: 1, g: 1, b: 1, a: 1}
+  monster:
+  - {fileID: 2217449801092445253, guid: ac65aea17aaa1d74ba9ff76d78c0318a, type: 3}
+  - {fileID: 2217449801092445253, guid: 6b5788e657631024c9f1e6565ca86f9c, type: 3}
+  - {fileID: 2217449801092445253, guid: bcd6f4287fb2307419c3a65a968008c8, type: 3}
+  - {fileID: 2217449801092445253, guid: 4c9f520777fc26047b7647261c55d545, type: 3}
+  - {fileID: 2217449801092445253, guid: 9244c1fca369f7349b402e090e13f994, type: 3}
+  level: 5
+  stagePoint:
+  - time: 0
+    type: 0
+    alert: 1
+    rate:
+      att: 0
+      hp: 0
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+    monster:
+    - butcher
+    monsters:
+    - name: butcher
+      rate: 1
+    count: 20
+  - time: 60
+    type: 0
+    alert: 0
+    rate:
+      att: 0.2
+      hp: 0.5
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+    monster:
+    - butcher
+    monsters:
+    - name: butcher
+      rate: 1
+    count: 40
+  - time: 100
+    type: 2
+    alert: 1
+    rate:
+      att: 0.4
+      hp: 1
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+    monster:
+    - butcher
+    - mech_s
+    monsters:
+    - name: butcher
+      rate: 1
+    - name: mech_s
+      rate: 1
+    count: 50
+  - time: 110
+    type: 2
+    alert: 0
+    rate:
+      att: 0.4
+      hp: 1
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+    monster:
+    - butcher
+    - mech_s
+    monsters:
+    - name: butcher
+      rate: 1
+    - name: mech_s
+      rate: 1
+    count: 50
+  - time: 120
+    type: 0
+    alert: 0
+    rate:
+      att: 0.4
+      hp: 1
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+    monster:
+    - butcher
+    - mech_s
+    monsters:
+    - name: butcher
+      rate: 1
+    - name: mech_s
+      rate: 1
+    count: 60
+  - time: 180
+    type: 0
+    alert: 0
+    rate:
+      att: 0.6
+      hp: 1.5
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+    monster:
+    - butcher
+    - mech_s
+    - ent_junior
+    monsters:
+    - name: butcher
+      rate: 1
+    - name: mech_s
+      rate: 1
+    - name: ent_junior
+      rate: 1
+    count: 80
+  - time: 200
+    type: 2
+    alert: 1
+    rate:
+      att: 0.8
+      hp: 2
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+    monster:
+    - butcher
+    - mech_s
+    - ent_junior
+    monsters:
+    - name: butcher
+      rate: 1
+    - name: mech_s
+      rate: 1
+    - name: ent_junior
+      rate: 1
+    count: 100
+  - time: 210
+    type: 2
+    alert: 0
+    rate:
+      att: 0.8
+      hp: 2
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+    monster:
+    - butcher
+    - mech_s
+    - ent_junior
+    monsters:
+    - name: butcher
+      rate: 1
+    - name: mech_s
+      rate: 1
+    - name: ent_junior
+      rate: 1
+    count: 100
+  - time: 240
+    type: 0
+    alert: 0
+    rate:
+      att: 0.8
+      hp: 2
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+    monster:
+    - butcher
+    - mech_s
+    - ent_junior
+    monsters:
+    - name: butcher
+      rate: 1
+    - name: mech_s
+      rate: 1
+    - name: ent_junior
+      rate: 1
+    count: 100
+  - time: 300
+    type: 1
+    alert: 1
+    rate:
+      att: 5
+      hp: 50
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+    monster:
+    - DarkAngel
+    monsters:
+    - name: DarkAngel
+      rate: 1
+    count: 1
+  - time: 360
+    type: 0
+    alert: 0
+    rate:
+      att: 1
+      hp: 2.5
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+    monster:
+    - butcher
+    - mech_s
+    - ent_junior
+    monsters:
+    - name: butcher
+      rate: 1
+    - name: mech_s
+      rate: 1
+    - name: ent_junior
+      rate: 1
+    count: 100
+  - time: 400
+    type: 2
+    alert: 1
+    rate:
+      att: 1.2
+      hp: 3
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+    monster:
+    - butcher
+    - mech_s
+    - ent_junior
+    monsters:
+    - name: butcher
+      rate: 1
+    - name: mech_s
+      rate: 1
+    - name: ent_junior
+      rate: 1
+    count: 100
+  - time: 410
+    type: 2
+    alert: 0
+    rate:
+      att: 1.2
+      hp: 3
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+    monster:
+    - butcher
+    - mech_s
+    - ent_junior
+    monsters:
+    - name: butcher
+      rate: 1
+    - name: mech_s
+      rate: 1
+    - name: ent_junior
+      rate: 1
+    count: 100
+  - time: 420
+    type: 0
+    alert: 0
+    rate:
+      att: 1.2
+      hp: 3
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+    monster:
+    - butcher
+    - mech_s
+    - ent_junior
+    monsters:
+    - name: butcher
+      rate: 1
+    - name: mech_s
+      rate: 1
+    - name: ent_junior
+      rate: 1
+    count: 100
+  - time: 480
+    type: 0
+    alert: 0
+    rate:
+      att: 1.4
+      hp: 3.5
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+    monster:
+    - butcher
+    - mech_s
+    - ent_junior
+    monsters:
+    - name: butcher
+      rate: 1
+    - name: mech_s
+      rate: 1
+    - name: ent_junior
+      rate: 1
+    count: 100
+  - time: 500
+    type: 2
+    alert: 1
+    rate:
+      att: 1.6
+      hp: 4
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+    monster:
+    - butcher
+    - mech_s
+    - ent_junior
+    monsters:
+    - name: butcher
+      rate: 1
+    - name: mech_s
+      rate: 1
+    - name: ent_junior
+      rate: 1
+    count: 100
+  - time: 510
+    type: 2
+    alert: 0
+    rate:
+      att: 1.6
+      hp: 4
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+    monster:
+    - butcher
+    - mech_s
+    - ent_junior
+    monsters:
+    - name: butcher
+      rate: 1
+    - name: mech_s
+      rate: 1
+    - name: ent_junior
+      rate: 1
+    count: 100
+  - time: 540
+    type: 0
+    alert: 0
+    rate:
+      att: 1.6
+      hp: 4
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+    monster:
+    - butcher
+    - mech_s
+    - ent_junior
+    monsters:
+    - name: butcher
+      rate: 1
+    - name: mech_s
+      rate: 1
+    - name: ent_junior
+      rate: 1
+    count: 200
+  - time: 600
+    type: 2
+    alert: 0
+    rate:
+      att: 1
+      hp: 2.5
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+    monster:
+    - butcher
+    - mech_s
+    - ent_junior
+    monsters:
+    - name: butcher
+      rate: 1
+    - name: mech_s
+      rate: 1
+    - name: ent_junior
+      rate: 1
+    count: 200
+  - time: 600
+    type: 1
+    alert: 1
+    rate:
+      att: 10
+      hp: 100
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+    monster:
+    - mech_B
+    monsters:
+    - name: mech_B
+      rate: 1
+    count: 1
+  nextStage: {fileID: 11400000, guid: 288a70d6d62cd8e4e8ec20876addfa9c, type: 2}

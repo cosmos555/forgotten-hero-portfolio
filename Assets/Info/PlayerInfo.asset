@@ -1,0 +1,127 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1230d4ad13abc947ba388e082cdd7f6, type: 3}
+  m_Name: PlayerInfo
+  m_EditorClassIdentifier: 
+  initial:
+    nickname: Player
+    level: 1
+    wealth:
+      exp: 0
+      gold: 0
+      dia: 3000
+      meat: 100
+      rune: 0
+      box0: 0
+      box1: 0
+      box2: 0
+      box3: 0
+      box4: 0
+      whet: 0
+      silver: 0
+    equip:
+      weapon: 2
+      shield: 3
+      helmet: -1
+      cloth: 0
+      shoes: 1
+      back: -1
+      acc1: -1
+      acc2: -1
+    stat:
+      att: 10
+      hp: 100
+      pdef: 5
+      mdef: 5
+      absorb: 0
+      critRate: 0.05
+      critDamage: 2
+      attackRange: 0.8
+      attackSpeed: 2
+      moveSpeed: 1
+      coolRdx: 0
+      expRange: 0.5
+      activeSlot: 5
+      passiveSlot: 5
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    inventory:
+    - infoKey: Cloth1
+      grade: 0
+      level: 1
+      quality: 0.5
+      flag: 0
+    - infoKey: Shoes1
+      grade: 0
+      level: 1
+      quality: 0.5
+      flag: 0
+    - infoKey: Sword1
+      grade: 0
+      level: 1
+      quality: 0.5
+      flag: 0
+    - infoKey: Shield1
+      grade: 0
+      level: 1
+      quality: 0.5
+      flag: 0
+    dungeon:
+    - infoKey: Dungeon1
+      clear: 0
+      star: 0
+      highScore: 0
+  lStat:
+    att: 2
+    hp: 10
+    pdef: 1
+    mdef: 0
+    absorb: 0
+    critRate: 0
+    critDamage: 0
+    attackRange: 0
+    attackSpeed: 0
+    moveSpeed: 0
+    coolRdx: 0
+    expRange: 0
+    activeSlot: 0
+    passiveSlot: 0
+    projSize: 0
+    incDur: 0
+    reflDmg: 0
+    projRefl: 0
+    avoid: 0
+    dmgReduction: 0
+    projCount: 0
+    extraGold: 0
+    extraExp: 0
+    extraHeal: 0
+    extraSpasticity: 0
+    reduceSpasticity: 0
+    resistDeath: 0
+    extraSilver: 0
+    incDmg: 0
+    hpRecovery: 0

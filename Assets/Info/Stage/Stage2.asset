@@ -1,0 +1,795 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bd51c0defafa21f479ffd6c15b21a7cb, type: 3}
+  m_Name: Stage2
+  m_EditorClassIdentifier: 
+  no: 1
+  image: {fileID: 21300000, guid: 2c58bbef4f4685342a794358338f9658, type: 3}
+  field: {fileID: 3923350192012805971, guid: 69204bd63a338c247913aa7e592417ac, type: 3}
+  globalLightIntensity: 1
+  globalLightColor: {r: 1, g: 1, b: 1, a: 1}
+  monster:
+  - {fileID: 2217449801092445253, guid: cdfec71a046a06b41b35bf46b426a960, type: 3}
+  - {fileID: 2217449801092445253, guid: 07e04bc1a3c1f234a994206ad4dc2bc1, type: 3}
+  - {fileID: 2217449801092445253, guid: e84eb6c86740ebc4faf42125e92f8ddf, type: 3}
+  - {fileID: 2217449801092445253, guid: 8547cd47b8baf8f439a661e5a3c222c3, type: 3}
+  - {fileID: 2217449801092445253, guid: 371b57eb260ec5b42bc7cde98f57d0c9, type: 3}
+  level: 2
+  stagePoint:
+  - time: 0
+    type: 0
+    alert: 1
+    rate:
+      att: 0
+      hp: 0
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+    monster:
+    - Skeleton1
+    monsters:
+    - name: Skeleton1
+      rate: 1
+    count: 20
+  - time: 60
+    type: 0
+    alert: 0
+    rate:
+      att: 0.2
+      hp: 0.5
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+    monster:
+    - Skeleton1
+    monsters:
+    - name: Skeleton1
+      rate: 1
+    count: 40
+  - time: 100
+    type: 2
+    alert: 1
+    rate:
+      att: 0.4
+      hp: 1
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+    monster:
+    - Skeleton1
+    - Skeleton2
+    monsters:
+    - name: Skeleton1
+      rate: 1
+    - name: Skeleton2
+      rate: 1
+    count: 50
+  - time: 110
+    type: 2
+    alert: 0
+    rate:
+      att: 0.4
+      hp: 1
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+    monster:
+    - Skeleton1
+    - Skeleton2
+    monsters:
+    - name: Skeleton1
+      rate: 1
+    - name: Skeleton2
+      rate: 1
+    count: 50
+  - time: 120
+    type: 0
+    alert: 0
+    rate:
+      att: 0.4
+      hp: 1
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+    monster:
+    - Skeleton1
+    - Skeleton2
+    monsters:
+    - name: Skeleton1
+      rate: 1
+    - name: Skeleton2
+      rate: 1
+    count: 60
+  - time: 180
+    type: 0
+    alert: 0
+    rate:
+      att: 0.6
+      hp: 1.5
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+    monster:
+    - Skeleton1
+    - Skeleton2
+    - Skeleton3
+    monsters:
+    - name: Skeleton1
+      rate: 1
+    - name: Skeleton2
+      rate: 1
+    - name: Skeleton3
+      rate: 1
+    count: 80
+  - time: 200
+    type: 2
+    alert: 1
+    rate:
+      att: 0.8
+      hp: 2
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+    monster:
+    - Skeleton1
+    - Skeleton2
+    - Skeleton3
+    monsters:
+    - name: Skeleton1
+      rate: 1
+    - name: Skeleton2
+      rate: 1
+    - name: Skeleton3
+      rate: 1
+    count: 100
+  - time: 210
+    type: 2
+    alert: 0
+    rate:
+      att: 0.8
+      hp: 2
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+    monster:
+    - Skeleton1
+    - Skeleton2
+    - Skeleton3
+    monsters:
+    - name: Skeleton1
+      rate: 1
+    - name: Skeleton2
+      rate: 1
+    - name: Skeleton3
+      rate: 1
+    count: 100
+  - time: 240
+    type: 0
+    alert: 0
+    rate:
+      att: 0.8
+      hp: 2
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+    monster:
+    - Skeleton1
+    - Skeleton2
+    - Skeleton3
+    monsters:
+    - name: Skeleton1
+      rate: 1
+    - name: Skeleton2
+      rate: 1
+    - name: Skeleton3
+      rate: 1
+    count: 100
+  - time: 300
+    type: 1
+    alert: 1
+    rate:
+      att: 5
+      hp: 50
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+    monster:
+    - Skeleton4
+    monsters:
+    - name: Skeleton4
+      rate: 1
+    count: 1
+  - time: 360
+    type: 0
+    alert: 0
+    rate:
+      att: 1
+      hp: 2.5
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+    monster:
+    - Skeleton1
+    - Skeleton2
+    - Skeleton3
+    monsters:
+    - name: Skeleton1
+      rate: 1
+    - name: Skeleton2
+      rate: 1
+    - name: Skeleton3
+      rate: 1
+    count: 100
+  - time: 400
+    type: 2
+    alert: 1
+    rate:
+      att: 1.2
+      hp: 3
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+    monster:
+    - Skeleton1
+    - Skeleton2
+    - Skeleton3
+    monsters:
+    - name: Skeleton1
+      rate: 1
+    - name: Skeleton2
+      rate: 1
+    - name: Skeleton3
+      rate: 1
+    count: 100
+  - time: 410
+    type: 2
+    alert: 0
+    rate:
+      att: 1.2
+      hp: 3
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+    monster:
+    - Skeleton1
+    - Skeleton2
+    - Skeleton3
+    monsters:
+    - name: Skeleton1
+      rate: 1
+    - name: Skeleton2
+      rate: 1
+    - name: Skeleton3
+      rate: 1
+    count: 100
+  - time: 420
+    type: 0
+    alert: 0
+    rate:
+      att: 1.2
+      hp: 3
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+    monster:
+    - Skeleton1
+    - Skeleton2
+    - Skeleton3
+    monsters:
+    - name: Skeleton1
+      rate: 1
+    - name: Skeleton2
+      rate: 1
+    - name: Skeleton3
+      rate: 1
+    count: 100
+  - time: 480
+    type: 0
+    alert: 0
+    rate:
+      att: 1.4
+      hp: 3.5
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+    monster:
+    - Skeleton1
+    - Skeleton2
+    - Skeleton3
+    monsters:
+    - name: Skeleton1
+      rate: 1
+    - name: Skeleton2
+      rate: 1
+    - name: Skeleton3
+      rate: 1
+    count: 100
+  - time: 500
+    type: 2
+    alert: 1
+    rate:
+      att: 1.6
+      hp: 4
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+    monster:
+    - Skeleton1
+    - Skeleton2
+    - Skeleton3
+    monsters:
+    - name: Skeleton1
+      rate: 1
+    - name: Skeleton2
+      rate: 1
+    - name: Skeleton3
+      rate: 1
+    count: 100
+  - time: 510
+    type: 2
+    alert: 0
+    rate:
+      att: 1.6
+      hp: 4
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+    monster:
+    - Skeleton1
+    - Skeleton2
+    - Skeleton3
+    monsters:
+    - name: Skeleton1
+      rate: 1
+    - name: Skeleton2
+      rate: 1
+    - name: Skeleton3
+      rate: 1
+    count: 200
+  - time: 540
+    type: 0
+    alert: 0
+    rate:
+      att: 1.6
+      hp: 4
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+    monster:
+    - Skeleton1
+    - Skeleton2
+    - Skeleton3
+    monsters:
+    - name: Skeleton1
+      rate: 1
+    - name: Skeleton2
+      rate: 1
+    - name: Skeleton3
+      rate: 1
+    count: 200
+  - time: 600
+    type: 2
+    alert: 0
+    rate:
+      att: 1
+      hp: 2.5
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+    monster:
+    - Skeleton1
+    - Skeleton2
+    - Skeleton3
+    monsters:
+    - name: Skeleton1
+      rate: 1
+    - name: Skeleton2
+      rate: 1
+    - name: Skeleton3
+      rate: 1
+    count: 200
+  - time: 600
+    type: 1
+    alert: 1
+    rate:
+      att: 10
+      hp: 100
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+    monster:
+    - SkeletonKing
+    monsters:
+    - name: SkeletonKing
+      rate: 1
+    count: 1
+  nextStage: {fileID: 11400000, guid: 3b077cda47d235845a3c739c4a88231e, type: 2}

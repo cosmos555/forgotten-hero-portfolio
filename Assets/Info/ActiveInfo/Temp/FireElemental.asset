@@ -1,0 +1,215 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ad176582511ef546ae74c9ee7bb2402, type: 3}
+  m_Name: FireElemental
+  m_EditorClassIdentifier: 
+  no: 50
+  type: 1
+  grade: 3
+  weaponType: 5
+  user: 0
+  icon: {fileID: 21300000, guid: a0b5c060b314a8f4b8ccf13efc4ed284, type: 3}
+  effect: 
+  casting: 1
+  hardCasting: 0
+  range: 2
+  coolTime: 15
+  motion: Magic1
+  afterMotion: 
+  target: 1
+  moving: 0
+  mobility: 0
+  approach: 1
+  level: 0
+  forLevelup: 0
+  maxLevel: 3
+  behaviours:
+  - type: 0
+    projectile: koanofhorns
+    moving: 0
+    startFromOwner: 1
+    deal:
+      physics:
+        att: 100
+        hp: 0
+        pdef: 0
+        mdef: 0
+        absorb: 0
+        critRate: 0
+        critDamage: 0
+        attackRange: 0
+        attackSpeed: 0
+        moveSpeed: 0
+        coolRdx: 0
+        expRange: 0
+        activeSlot: 0
+        passiveSlot: 0
+        projSize: 0
+        incDur: 0
+        reflDmg: 0
+        projRefl: 0
+        avoid: 0
+        dmgReduction: 0
+        projCount: 0
+        extraGold: 0
+        extraExp: 0
+        extraHeal: 0
+      magic:
+        att: 0
+        hp: 0
+        pdef: 0
+        mdef: 0
+        absorb: 0
+        critRate: 0
+        critDamage: 0
+        attackRange: 0
+        attackSpeed: 0
+        moveSpeed: 0
+        coolRdx: 0
+        expRange: 0
+        activeSlot: 0
+        passiveSlot: 0
+        projSize: 0
+        incDur: 0
+        reflDmg: 0
+        projRefl: 0
+        avoid: 0
+        dmgReduction: 0
+        projCount: 0
+        extraGold: 0
+        extraExp: 0
+        extraHeal: 0
+      absolute:
+        att: 0
+        hp: 0
+        pdef: 0
+        mdef: 0
+        absorb: 0
+        critRate: 0
+        critDamage: 0
+        attackRange: 0
+        attackSpeed: 0
+        moveSpeed: 0
+        coolRdx: 0
+        expRange: 0
+        activeSlot: 0
+        passiveSlot: 0
+        projSize: 0
+        incDur: 0
+        reflDmg: 0
+        projRefl: 0
+        avoid: 0
+        dmgReduction: 0
+        projCount: 0
+        extraGold: 0
+        extraExp: 0
+        extraHeal: 0
+    lDeal:
+      physics:
+        att: 20
+        hp: 0
+        pdef: 0
+        mdef: 0
+        absorb: 0
+        critRate: 0
+        critDamage: 0
+        attackRange: 0
+        attackSpeed: 0
+        moveSpeed: 0
+        coolRdx: 0
+        expRange: 0
+        activeSlot: 0
+        passiveSlot: 0
+        projSize: 0
+        incDur: 0
+        reflDmg: 0
+        projRefl: 0
+        avoid: 0
+        dmgReduction: 0
+        projCount: 0
+        extraGold: 0
+        extraExp: 0
+        extraHeal: 0
+      magic:
+        att: 0
+        hp: 0
+        pdef: 0
+        mdef: 0
+        absorb: 0
+        critRate: 0
+        critDamage: 0
+        attackRange: 0
+        attackSpeed: 0
+        moveSpeed: 0
+        coolRdx: 0
+        expRange: 0
+        activeSlot: 0
+        passiveSlot: 0
+        projSize: 0
+        incDur: 0
+        reflDmg: 0
+        projRefl: 0
+        avoid: 0
+        dmgReduction: 0
+        projCount: 0
+        extraGold: 0
+        extraExp: 0
+        extraHeal: 0
+      absolute:
+        att: 0
+        hp: 0
+        pdef: 0
+        mdef: 0
+        absorb: 0
+        critRate: 0
+        critDamage: 0
+        attackRange: 0
+        attackSpeed: 0
+        moveSpeed: 0
+        coolRdx: 0
+        expRange: 0
+        activeSlot: 0
+        passiveSlot: 0
+        projSize: 0
+        incDur: 0
+        reflDmg: 0
+        projRefl: 0
+        avoid: 0
+        dmgReduction: 0
+        projCount: 0
+        extraGold: 0
+        extraExp: 0
+        extraHeal: 0
+    variable:
+      projectileCount: 1
+      projectileAngle: 0
+      count: 1
+      term: 0
+      chain: 0
+      chainCount: 0
+      chainRange: 0
+      conditionDuration: 0
+    lVariable:
+      projectileCount: 0
+      projectileAngle: 0
+      count: 0
+      term: 0
+      chain: 0
+      chainCount: 0
+      chainRange: 0
+      conditionDuration: 0
+    condition:
+      infoKey: 
+      level: 0
+      duration: 0
+  nextActive: []
+  relatedPassive: []

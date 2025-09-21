@@ -1,0 +1,254 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ad176582511ef546ae74c9ee7bb2402, type: 3}
+  m_Name: Firewall2
+  m_EditorClassIdentifier: 
+  no: 66
+  type: 1
+  grade: 3
+  weaponType: 14
+  user: 0
+  icon: {fileID: 21300000, guid: ce3a85d8ba65d3c40aa37e7b4b3946a2, type: 3}
+  effect: 
+  casting: 1
+  hardCasting: 0
+  range: 2
+  coolTime: 13
+  motion: Magic1
+  afterMotion: 
+  target: 0
+  moving: 0
+  mobility: 0
+  approach: 0
+  level: 0
+  forLevelup: 0
+  maxLevel: 3
+  behaviours:
+  - type: 0
+    projectile: RandomFire
+    moving: 0
+    startFromOwner: 0
+    deal:
+      physics:
+        att: 75
+        hp: 0
+        pdef: 0
+        mdef: 0
+        absorb: 0
+        critRate: 0
+        critDamage: 0
+        attackRange: 0
+        attackSpeed: 0
+        moveSpeed: 0
+        coolRdx: 0
+        expRange: 0
+        activeSlot: 0
+        passiveSlot: 0
+        projSize: 0
+        incDur: 0
+        reflDmg: 0
+        projRefl: 0
+        avoid: 0
+        dmgReduction: 0
+        projCount: 0
+        extraGold: 0
+        extraExp: 0
+        extraHeal: 0
+        extraSpasticity: 0
+        reduceSpasticity: 0
+        resistDeath: 0
+        extraSilver: 0
+        incDmg: 0
+        hpRecovery: 0
+      magic:
+        att: 0
+        hp: 0
+        pdef: 0
+        mdef: 0
+        absorb: 0
+        critRate: 0
+        critDamage: 0
+        attackRange: 0
+        attackSpeed: 0
+        moveSpeed: 0
+        coolRdx: 0
+        expRange: 0
+        activeSlot: 0
+        passiveSlot: 0
+        projSize: 0
+        incDur: 0
+        reflDmg: 0
+        projRefl: 0
+        avoid: 0
+        dmgReduction: 0
+        projCount: 0
+        extraGold: 0
+        extraExp: 0
+        extraHeal: 0
+        extraSpasticity: 0
+        reduceSpasticity: 0
+        resistDeath: 0
+        extraSilver: 0
+        incDmg: 0
+        hpRecovery: 0
+      absolute:
+        att: 0
+        hp: 0
+        pdef: 0
+        mdef: 0
+        absorb: 0
+        critRate: 0
+        critDamage: 0
+        attackRange: 0
+        attackSpeed: 0
+        moveSpeed: 0
+        coolRdx: 0
+        expRange: 0
+        activeSlot: 0
+        passiveSlot: 0
+        projSize: 0
+        incDur: 0
+        reflDmg: 0
+        projRefl: 0
+        avoid: 0
+        dmgReduction: 0
+        projCount: 0
+        extraGold: 0
+        extraExp: 0
+        extraHeal: 0
+        extraSpasticity: 0
+        reduceSpasticity: 0
+        resistDeath: 0
+        extraSilver: 0
+        incDmg: 0
+        hpRecovery: 0
+    lDeal:
+      physics:
+        att: 15
+        hp: 0
+        pdef: 0
+        mdef: 0
+        absorb: 0
+        critRate: 0
+        critDamage: 0
+        attackRange: 0
+        attackSpeed: 0
+        moveSpeed: 0
+        coolRdx: 0
+        expRange: 0
+        activeSlot: 0
+        passiveSlot: 0
+        projSize: 0
+        incDur: 0
+        reflDmg: 0
+        projRefl: 0
+        avoid: 0
+        dmgReduction: 0
+        projCount: 0
+        extraGold: 0
+        extraExp: 0
+        extraHeal: 0
+        extraSpasticity: 0
+        reduceSpasticity: 0
+        resistDeath: 0
+        extraSilver: 0
+        incDmg: 0
+        hpRecovery: 0
+      magic:
+        att: 0
+        hp: 0
+        pdef: 0
+        mdef: 0
+        absorb: 0
+        critRate: 0
+        critDamage: 0
+        attackRange: 0
+        attackSpeed: 0
+        moveSpeed: 0
+        coolRdx: 0
+        expRange: 0
+        activeSlot: 0
+        passiveSlot: 0
+        projSize: 0
+        incDur: 0
+        reflDmg: 0
+        projRefl: 0
+        avoid: 0
+        dmgReduction: 0
+        projCount: 0
+        extraGold: 0
+        extraExp: 0
+        extraHeal: 0
+        extraSpasticity: 0
+        reduceSpasticity: 0
+        resistDeath: 0
+        extraSilver: 0
+        incDmg: 0
+        hpRecovery: 0
+      absolute:
+        att: 0
+        hp: 0
+        pdef: 0
+        mdef: 0
+        absorb: 0
+        critRate: 0
+        critDamage: 0
+        attackRange: 0
+        attackSpeed: 0
+        moveSpeed: 0
+        coolRdx: 0
+        expRange: 0
+        activeSlot: 0
+        passiveSlot: 0
+        projSize: 0
+        incDur: 0
+        reflDmg: 0
+        projRefl: 0
+        avoid: 0
+        dmgReduction: 0
+        projCount: 0
+        extraGold: 0
+        extraExp: 0
+        extraHeal: 0
+        extraSpasticity: 0
+        reduceSpasticity: 0
+        resistDeath: 0
+        extraSilver: 0
+        incDmg: 0
+        hpRecovery: 0
+    variable:
+      projectileCount: 10
+      projectileAngle: 0
+      count: 1
+      term: 0
+      chain: 0
+      chainCount: 0
+      chainRange: 0
+      conditionDuration: 0
+      spasticity: 0
+    lVariable:
+      projectileCount: 0
+      projectileAngle: 0
+      count: 0
+      term: 0
+      chain: 0
+      chainCount: 0
+      chainRange: 0
+      conditionDuration: 0
+      spasticity: 0
+    condition:
+      infoKey: 
+      level: 0
+      duration: 0
+  nextActive: []
+  relatedPassive:
+  - {fileID: 11400000, guid: d9347bd3179eb134ca24f3b117e13c8f, type: 2}

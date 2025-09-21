@@ -1,0 +1,640 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 73b047e3bd38e9f42974171265107ca3, type: 3}
+  m_Name: Dungeon4
+  m_EditorClassIdentifier: 
+  no: 3
+  image: {fileID: 0}
+  maps:
+  - {fileID: 3923350192012805971, guid: 8dd8759157d781741aab4e32d079184e, type: 3}
+  - {fileID: 3923350192012805971, guid: 678093bec235f824bb67fdcee2973c68, type: 3}
+  - {fileID: 3923350192012805971, guid: 260bfc1ff9e91ea4cad922a7124910c0, type: 3}
+  monster:
+  - {fileID: 2217449801092445253, guid: 1b6715bc60c2dc84787c152a1d81890e, type: 3}
+  - {fileID: 2217449801092445253, guid: 39cde5b23e0be6c498e673a9106b882a, type: 3}
+  - {fileID: 2217449801092445253, guid: 1b9002360e1f1904b83c79bd162cf1f2, type: 3}
+  - {fileID: 2217449801092445253, guid: 000b83a4a736a1f4fb1003f495f9ef2f, type: 3}
+  - {fileID: 2217449801092445253, guid: 77688843d99d16e44bceafa8c35dbc7c, type: 3}
+  - {fileID: 2217449801092445253, guid: f7d4d7279f57aa64e9875ef697a6e0c6, type: 3}
+  - {fileID: 2217449801092445253, guid: ab7a6112b2517de4c9cc82eae07053fa, type: 3}
+  - {fileID: 2217449801092445253, guid: 3e9d43ae2f134de439acfaf5f3ea60e3, type: 3}
+  - {fileID: 2217449801092445253, guid: 07e04bc1a3c1f234a994206ad4dc2bc1, type: 3}
+  - {fileID: 2217449801092445253, guid: e84eb6c86740ebc4faf42125e92f8ddf, type: 3}
+  middleBoss:
+  - name: bigbutcher
+    rate: 0.5
+  - name: darkangel
+    rate: 0.5
+  level: 9
+  rooms:
+  - rate:
+      att: 0
+      hp: 5
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters: []
+    count: 0
+  - rate:
+      att: 0
+      hp: 5
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters:
+    - name: butler
+      rate: 0.33
+    - name: Golem3
+      rate: 0.33
+    - name: maiden
+      rate: 0.33
+    count: 3
+  - rate:
+      att: 0.2
+      hp: 6
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters:
+    - name: butler
+      rate: 0.33
+    - name: Golem3
+      rate: 0.33
+    - name: maiden
+      rate: 0.33
+    count: 3
+  - rate:
+      att: 0.4
+      hp: 7
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters:
+    - name: butler
+      rate: 0.33
+    - name: Golem3
+      rate: 0.33
+    - name: maiden
+      rate: 0.33
+    count: 3
+  - rate:
+      att: 0.6
+      hp: 8
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters:
+    - name: butler
+      rate: 0.33
+    - name: Golem3
+      rate: 0.33
+    - name: maiden
+      rate: 0.33
+    count: 3
+  - rate:
+      att: 0.8
+      hp: 9
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters:
+    - name: butler
+      rate: 0.25
+    - name: Golem3
+      rate: 0.25
+    - name: maiden
+      rate: 0.25
+    - name: Fnatic
+      rate: 0.25
+    count: 3
+  - rate:
+      att: 1
+      hp: 11
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters:
+    - name: butler
+      rate: 0.25
+    - name: Golem3
+      rate: 0.25
+    - name: maiden
+      rate: 0.25
+    - name: Fnatic
+      rate: 0.25
+    count: 3
+  - rate:
+      att: 1.2
+      hp: 13
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters:
+    - name: butler
+      rate: 0.25
+    - name: Golem3
+      rate: 0.25
+    - name: maiden
+      rate: 0.25
+    - name: Fnatic
+      rate: 0.25
+    count: 3
+  - rate:
+      att: 1.4
+      hp: 15
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters:
+    - name: butler
+      rate: 0.25
+    - name: Golem3
+      rate: 0.25
+    - name: maiden
+      rate: 0.25
+    - name: Fnatic
+      rate: 0.25
+    count: 3
+  - rate:
+      att: 1.6
+      hp: 17
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters:
+    - name: butler
+      rate: 0.25
+    - name: Golem3
+      rate: 0.25
+    - name: maiden
+      rate: 0.25
+    - name: Fnatic
+      rate: 0.25
+    count: 3
+  - rate:
+      att: 1.8
+      hp: 20
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters:
+    - name: butler
+      rate: 0.25
+    - name: Golem3
+      rate: 0.25
+    - name: maiden
+      rate: 0.25
+    - name: Fnatic
+      rate: 0.25
+    - name: undertaker
+      rate: 0.25
+    count: 3
+  - rate:
+      att: 2
+      hp: 23
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters:
+    - name: butler
+      rate: 0.25
+    - name: Golem3
+      rate: 0.25
+    - name: maiden
+      rate: 0.25
+    - name: Fnatic
+      rate: 0.25
+    - name: undertaker
+      rate: 0.25
+    count: 3
+  - rate:
+      att: 2.2
+      hp: 26
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters:
+    - name: butler
+      rate: 0.25
+    - name: Golem3
+      rate: 0.25
+    - name: maiden
+      rate: 0.25
+    - name: Fnatic
+      rate: 0.25
+    - name: undertaker
+      rate: 0.25
+    count: 3
+  - rate:
+      att: 2.4
+      hp: 29
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters:
+    - name: butler
+      rate: 0.25
+    - name: Golem3
+      rate: 0.25
+    - name: maiden
+      rate: 0.25
+    - name: Fnatic
+      rate: 0.25
+    - name: undertaker
+      rate: 0.25
+    count: 3
+  - rate:
+      att: 2.6
+      hp: 32
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters:
+    - name: S_hallow
+      rate: 1
+    count: 1
+  nextStage: {fileID: 0}

@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c5655e25b154fd943a72a7f4cf8e33a2, type: 3}
+  m_Name: Helmet5
+  m_EditorClassIdentifier: 
+  type: 2
+  weaponType: 0
+  images:
+  - key: Helmet1
+    sprite: {fileID: 21300000, guid: 33aac3dbeab714a108b7950d9e962694, type: 3}
+  - key: Helmet2
+    sprite: {fileID: 0}
+  stat:
+    att: 0
+    hp: 50
+    pdef: 1
+    mdef: 0
+    absorb: 0
+    critRate: 0
+    critDamage: 0
+    attackRange: 0
+    attackSpeed: 0
+    moveSpeed: 0
+    coolRdx: 0
+    expRange: 0
+    activeSlot: 0
+    passiveSlot: 0
+    projSize: 0
+    incDur: 0
+    reflDmg: 0
+    projRefl: 0
+    avoid: 0
+    dmgReduction: 0
+    projCount: 0
+  lStat:
+    att: 0
+    hp: 5
+    pdef: 0.1
+    mdef: 0
+    absorb: 0
+    critRate: 0
+    critDamage: 0
+    attackRange: 0
+    attackSpeed: 0
+    moveSpeed: 0
+    coolRdx: 0
+    expRange: 0
+    activeSlot: 0
+    passiveSlot: 0
+    projSize: 0
+    incDur: 0
+    reflDmg: 0
+    projRefl: 0
+    avoid: 0
+    dmgReduction: 0
+    projCount: 0
+  active: []
+  hair: 0
+  inUse: 1

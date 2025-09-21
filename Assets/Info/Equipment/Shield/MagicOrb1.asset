@@ -1,0 +1,90 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c5655e25b154fd943a72a7f4cf8e33a2, type: 3}
+  m_Name: MagicOrb1
+  m_EditorClassIdentifier: 
+  type: 1
+  weaponType: 14
+  images:
+  - key: LWeapon
+    sprite: {fileID: 0}
+  - key: LShield
+    sprite: {fileID: 21300000, guid: ddd31e83a1914334d92f9bdf1154782f, type: 3}
+  - key: Sub
+    sprite: {fileID: 0}
+  stat:
+    att: 1
+    hp: 0
+    pdef: 0
+    mdef: 0
+    absorb: 0
+    critRate: 0
+    critDamage: 0
+    attackRange: 0
+    attackSpeed: 0
+    moveSpeed: 0
+    coolRdx: 0.1
+    expRange: 0
+    activeSlot: 0
+    passiveSlot: 0
+    projSize: 0
+    incDur: 0
+    reflDmg: 0
+    projRefl: 0
+    avoid: 0
+    dmgReduction: 0
+    projCount: 0
+    extraGold: 0
+    extraExp: 0
+    extraHeal: 0
+    extraSpasticity: 0
+    reduceSpasticity: 0
+    extraLife: 0
+    extraSilver: 0
+    incDmg: 0.1
+  lStat:
+    att: 0.1
+    hp: 0
+    pdef: 0
+    mdef: 0
+    absorb: 0
+    critRate: 0
+    critDamage: 0
+    attackRange: 0
+    attackSpeed: 0
+    moveSpeed: 0
+    coolRdx: 0
+    expRange: 0
+    activeSlot: 0
+    passiveSlot: 0
+    projSize: 0
+    incDur: 0
+    reflDmg: 0
+    projRefl: 0
+    avoid: 0
+    dmgReduction: 0
+    projCount: 0
+    extraGold: 0
+    extraExp: 0
+    extraHeal: 0
+    extraSpasticity: 0
+    reduceSpasticity: 0
+    extraLife: 0
+    extraSilver: 0
+    incDmg: 0
+  active:
+  - infoKey: Flash
+    level: 1
+    useTime: 0
+    delay: 0
+  hair: 1
+  inUse: 1

@@ -1,0 +1,638 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 73b047e3bd38e9f42974171265107ca3, type: 3}
+  m_Name: Dungeon2
+  m_EditorClassIdentifier: 
+  no: 1
+  image: {fileID: 0}
+  maps:
+  - {fileID: 3923350192012805971, guid: b85035980bfde56469e2d36e6a2f7d40, type: 3}
+  - {fileID: 3923350192012805971, guid: 1002a04381b47ba4483bbe53436098b8, type: 3}
+  - {fileID: 3923350192012805971, guid: f67a93be096db1c4c96fd8d95ce90ae6, type: 3}
+  monster:
+  - {fileID: 2217449801092445253, guid: 7dc1ac48f0ac9e842947d04463d0686b, type: 3}
+  - {fileID: 2217449801092445253, guid: 1359bab8038a7174087aa5bdf93970e7, type: 3}
+  - {fileID: 2217449801092445253, guid: 2575604dd517b194b91ca7bd48662371, type: 3}
+  - {fileID: 2217449801092445253, guid: af9b3d4fe9c7f4941b8eb937040fd29b, type: 3}
+  - {fileID: 2217449801092445253, guid: cedc8f70106dba046b68dffd7e035d28, type: 3}
+  - {fileID: 2217449801092445253, guid: 740728dd7f5dc684f9ccbfc85a51759c, type: 3}
+  - {fileID: 2217449801092445253, guid: 0bb4b02bca779bf478f6e03b2d6be0a9, type: 3}
+  - {fileID: 2217449801092445253, guid: f7d51a02954e5b642a584e66963c9a5d, type: 3}
+  middleBoss:
+  - name: Orc4
+    rate: 0.5
+  - name: SpiderBoss
+    rate: 0.5
+  level: 3
+  rooms:
+  - rate:
+      att: 0
+      hp: 5
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters: []
+    count: 0
+  - rate:
+      att: 0
+      hp: 5
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters:
+    - name: Orc1
+      rate: 0.5
+    - name: Spider1
+      rate: 0.3
+    - name: Orc3
+      rate: 0.2
+    count: 3
+  - rate:
+      att: 0.2
+      hp: 6
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters:
+    - name: Orc1
+      rate: 0.5
+    - name: Spider1
+      rate: 0.3
+    - name: Orc3
+      rate: 0.2
+    count: 3
+  - rate:
+      att: 0.4
+      hp: 7
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters:
+    - name: Orc1
+      rate: 0.5
+    - name: Spider1
+      rate: 0.3
+    - name: Orc3
+      rate: 0.2
+    count: 3
+  - rate:
+      att: 0.6
+      hp: 8
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters:
+    - name: Orc1
+      rate: 0.5
+    - name: Spider1
+      rate: 0.3
+    - name: Orc3
+      rate: 0.2
+    count: 3
+  - rate:
+      att: 0.8
+      hp: 9
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters:
+    - name: Orc1
+      rate: 0.4
+    - name: Spider1
+      rate: 0.2
+    - name: Orc3
+      rate: 0.2
+    - name: Orc2
+      rate: 0.2
+    count: 3
+  - rate:
+      att: 1
+      hp: 11
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters:
+    - name: Orc1
+      rate: 0.4
+    - name: Spider1
+      rate: 0.2
+    - name: Orc3
+      rate: 0.2
+    - name: Orc2
+      rate: 0.2
+    count: 3
+  - rate:
+      att: 1.2
+      hp: 13
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters:
+    - name: Orc1
+      rate: 0.4
+    - name: Spider1
+      rate: 0.2
+    - name: Orc3
+      rate: 0.2
+    - name: Orc2
+      rate: 0.2
+    count: 3
+  - rate:
+      att: 1.4
+      hp: 15
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters:
+    - name: Orc1
+      rate: 0.4
+    - name: Spider1
+      rate: 0.2
+    - name: Orc3
+      rate: 0.2
+    - name: Orc2
+      rate: 0.2
+    count: 3
+  - rate:
+      att: 1.6
+      hp: 17
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters:
+    - name: Orc1
+      rate: 0.4
+    - name: Spider1
+      rate: 0.2
+    - name: Orc3
+      rate: 0.2
+    - name: Orc2
+      rate: 0.2
+    count: 3
+  - rate:
+      att: 1.8
+      hp: 20
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters:
+    - name: Orc1
+      rate: 0.2
+    - name: Spider1
+      rate: 0.2
+    - name: Orc3
+      rate: 0.2
+    - name: Orc2
+      rate: 0.2
+    - name: Golem
+      rate: 0.2
+    count: 3
+  - rate:
+      att: 2
+      hp: 23
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters:
+    - name: Orc1
+      rate: 0.2
+    - name: Spider1
+      rate: 0.2
+    - name: Orc3
+      rate: 0.2
+    - name: Orc2
+      rate: 0.2
+    - name: Golem
+      rate: 0.2
+    count: 3
+  - rate:
+      att: 2.2
+      hp: 26
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters:
+    - name: Orc1
+      rate: 0.2
+    - name: Spider1
+      rate: 0.2
+    - name: Orc3
+      rate: 0.2
+    - name: Orc2
+      rate: 0.2
+    - name: Golem
+      rate: 0.2
+    count: 3
+  - rate:
+      att: 2.4
+      hp: 29
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters:
+    - name: Orc1
+      rate: 0.2
+    - name: Spider1
+      rate: 0.2
+    - name: Orc3
+      rate: 0.2
+    - name: Orc2
+      rate: 0.2
+    - name: Golem
+      rate: 0.2
+    count: 3
+  - rate:
+      att: 2.6
+      hp: 32
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters:
+    - name: wWolf
+      rate: 1
+    count: 1
+  nextStage: {fileID: 11400000, guid: 3a6a3a3ab4abbe24e8af63e4df8efe53, type: 2}

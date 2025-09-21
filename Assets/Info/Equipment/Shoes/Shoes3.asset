@@ -1,0 +1,87 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c5655e25b154fd943a72a7f4cf8e33a2, type: 3}
+  m_Name: Shoes3
+  m_EditorClassIdentifier: 
+  type: 4
+  weaponType: 0
+  images:
+  - key: RCFoot
+    sprite: {fileID: 6733594908915214068, guid: f264b1ba2e113164d94c72124e8fdea9, type: 3}
+  - key: LCFoot
+    sprite: {fileID: 3805336920832468827, guid: f264b1ba2e113164d94c72124e8fdea9, type: 3}
+  stat:
+    att: 0
+    hp: 50
+    pdef: 0
+    mdef: 0
+    absorb: 0
+    critRate: 0
+    critDamage: 0
+    attackRange: 0
+    attackSpeed: 0
+    moveSpeed: 0.5
+    coolRdx: 0
+    expRange: 0
+    activeSlot: 0
+    passiveSlot: 0
+    projSize: 0
+    incDur: 0
+    reflDmg: 0
+    projRefl: 0
+    avoid: 0
+    dmgReduction: 0
+    projCount: 0
+    extraGold: 0
+    extraExp: 0
+    extraHeal: 0
+    extraSpasticity: 0
+    reduceSpasticity: 0
+    resistDeath: 0
+    extraSilver: 0
+    incDmg: 0
+    hpRecovery: 0
+  lStat:
+    att: 0
+    hp: 5
+    pdef: 0
+    mdef: 0
+    absorb: 0
+    critRate: 0
+    critDamage: 0
+    attackRange: 0
+    attackSpeed: 0
+    moveSpeed: 0
+    coolRdx: 0
+    expRange: 0
+    activeSlot: 0
+    passiveSlot: 0
+    projSize: 0
+    incDur: 0
+    reflDmg: 0
+    projRefl: 0
+    avoid: 0
+    dmgReduction: 0
+    projCount: 0
+    extraGold: 0
+    extraExp: 0
+    extraHeal: 0
+    extraSpasticity: 0
+    reduceSpasticity: 0
+    resistDeath: 0
+    extraSilver: 0
+    incDmg: 0
+    hpRecovery: 0
+  active: []
+  hair: 1
+  flipY: 0
+  inUse: 1

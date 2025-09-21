@@ -1,0 +1,638 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 73b047e3bd38e9f42974171265107ca3, type: 3}
+  m_Name: Dungeon3
+  m_EditorClassIdentifier: 
+  no: 2
+  image: {fileID: 0}
+  maps:
+  - {fileID: 3923350192012805971, guid: 596d670b03621bf4c9a8639b3cfab787, type: 3}
+  - {fileID: 3923350192012805971, guid: 62e48051852610844913c64889ceffe2, type: 3}
+  - {fileID: 3923350192012805971, guid: b09c0c3a6aad6944eabb24826226e9bb, type: 3}
+  monster:
+  - {fileID: 2217449801092445253, guid: cdfec71a046a06b41b35bf46b426a960, type: 3}
+  - {fileID: 2217449801092445253, guid: 07e04bc1a3c1f234a994206ad4dc2bc1, type: 3}
+  - {fileID: 2217449801092445253, guid: e84eb6c86740ebc4faf42125e92f8ddf, type: 3}
+  - {fileID: 2217449801092445253, guid: bede54d1ac81b804c9ddaca215c3d2b4, type: 3}
+  - {fileID: 2217449801092445253, guid: bb2f83b57471c7846b137a57f4ac5cbe, type: 3}
+  - {fileID: 2217449801092445253, guid: 8547cd47b8baf8f439a661e5a3c222c3, type: 3}
+  - {fileID: 2217449801092445253, guid: 8ecd118975ca04f4fb807ac0634446b2, type: 3}
+  - {fileID: 2217449801092445253, guid: 371b57eb260ec5b42bc7cde98f57d0c9, type: 3}
+  middleBoss:
+  - name: Skeleton4
+    rate: 0.5
+  - name: Skeleton5
+    rate: 0.5
+  level: 6
+  rooms:
+  - rate:
+      att: 0
+      hp: 5
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters: []
+    count: 0
+  - rate:
+      att: 0
+      hp: 5
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters:
+    - name: Skeleton1
+      rate: 0.5
+    - name: Skeleton2
+      rate: 0.3
+    - name: Golem2
+      rate: 0.2
+    count: 3
+  - rate:
+      att: 0.2
+      hp: 6
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters:
+    - name: Skeleton1
+      rate: 0.5
+    - name: Skeleton2
+      rate: 0.3
+    - name: Golem2
+      rate: 0.2
+    count: 3
+  - rate:
+      att: 0.4
+      hp: 7
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters:
+    - name: Skeleton1
+      rate: 0.5
+    - name: Skeleton2
+      rate: 0.3
+    - name: Golem2
+      rate: 0.2
+    count: 3
+  - rate:
+      att: 0.6
+      hp: 8
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters:
+    - name: Skeleton1
+      rate: 0.5
+    - name: Skeleton2
+      rate: 0.3
+    - name: Golem2
+      rate: 0.2
+    count: 3
+  - rate:
+      att: 0.8
+      hp: 9
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters:
+    - name: Skeleton1
+      rate: 0.4
+    - name: Skeleton2
+      rate: 0.2
+    - name: Golem2
+      rate: 0.2
+    - name: Skeleton3
+      rate: 0.2
+    count: 3
+  - rate:
+      att: 1
+      hp: 11
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters:
+    - name: Skeleton1
+      rate: 0.4
+    - name: Skeleton2
+      rate: 0.2
+    - name: Golem2
+      rate: 0.2
+    - name: Skeleton3
+      rate: 0.2
+    count: 3
+  - rate:
+      att: 1.2
+      hp: 13
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters:
+    - name: Skeleton1
+      rate: 0.4
+    - name: Skeleton2
+      rate: 0.2
+    - name: Golem2
+      rate: 0.2
+    - name: Skeleton3
+      rate: 0.2
+    count: 3
+  - rate:
+      att: 1.4
+      hp: 15
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters:
+    - name: Skeleton1
+      rate: 0.4
+    - name: Skeleton2
+      rate: 0.2
+    - name: Golem2
+      rate: 0.2
+    - name: Skeleton3
+      rate: 0.2
+    count: 3
+  - rate:
+      att: 1.6
+      hp: 17
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters:
+    - name: Skeleton1
+      rate: 0.4
+    - name: Skeleton2
+      rate: 0.2
+    - name: Golem2
+      rate: 0.2
+    - name: Skeleton3
+      rate: 0.2
+    count: 3
+  - rate:
+      att: 1.8
+      hp: 20
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters:
+    - name: Skeleton1
+      rate: 0.2
+    - name: Skeleton2
+      rate: 0.2
+    - name: Golem2
+      rate: 0.2
+    - name: Skeleton3
+      rate: 0.2
+    - name: GoblinBoss
+      rate: 0.2
+    count: 3
+  - rate:
+      att: 2
+      hp: 23
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters:
+    - name: Skeleton1
+      rate: 0.2
+    - name: Skeleton2
+      rate: 0.2
+    - name: Golem2
+      rate: 0.2
+    - name: Skeleton3
+      rate: 0.2
+    - name: GoblinBoss
+      rate: 0.2
+    count: 3
+  - rate:
+      att: 2.2
+      hp: 26
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters:
+    - name: Skeleton1
+      rate: 0.2
+    - name: Skeleton2
+      rate: 0.2
+    - name: Golem2
+      rate: 0.2
+    - name: Skeleton3
+      rate: 0.2
+    - name: GoblinBoss
+      rate: 0.2
+    count: 3
+  - rate:
+      att: 2.4
+      hp: 29
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters:
+    - name: Skeleton1
+      rate: 0.2
+    - name: Skeleton2
+      rate: 0.2
+    - name: Golem2
+      rate: 0.2
+    - name: Skeleton3
+      rate: 0.2
+    - name: GoblinBoss
+      rate: 0.2
+    count: 3
+  - rate:
+      att: 2.6
+      hp: 32
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters:
+    - name: SkeletonKing
+      rate: 1
+    count: 1
+  nextStage: {fileID: 11400000, guid: 2291ac93bae7db9438333719f4ad51a7, type: 2}

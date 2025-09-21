@@ -1,0 +1,248 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ad176582511ef546ae74c9ee7bb2402, type: 3}
+  m_Name: BlackHole
+  m_EditorClassIdentifier: 
+  no: 13
+  type: 1
+  grade: 3
+  weaponType: 5
+  user: 0
+  icon: {fileID: 21300000, guid: f028473f73e926f44ba043425db62dae, type: 3}
+  effect: 
+  casting: 0
+  hardCasting: 0
+  range: 2
+  coolTime: 12
+  motion: Attack1
+  afterMotion: 
+  target: 1
+  moving: 0
+  mobility: 0
+  approach: 1
+  level: 0
+  forLevelup: 0
+  maxLevel: 3
+  behaviours:
+  - type: 0
+    projectile: BlackHole
+    moving: 0
+    startFromOwner: 1
+    deal:
+      physics:
+        att: 100
+        hp: 0
+        pdef: 0
+        mdef: 0
+        absorb: 0
+        critRate: 0
+        critDamage: 0
+        attackRange: 0
+        attackSpeed: 0
+        moveSpeed: 0
+        coolRdx: 0
+        expRange: 0
+        activeSlot: 0
+        passiveSlot: 0
+        projSize: 0
+        incDur: 0
+        reflDmg: 0
+        projRefl: 0
+        avoid: 0
+        dmgReduction: 0
+        projCount: 0
+        extraGold: 0
+        extraExp: 0
+        extraHeal: 0
+        extraSpasticity: 0
+        reduceSpasticity: 0
+        resistDeath: 0
+        extraSilver: 0
+        incDmg: 0
+      magic:
+        att: 0
+        hp: 0
+        pdef: 0
+        mdef: 0
+        absorb: 0
+        critRate: 0
+        critDamage: 0
+        attackRange: 0
+        attackSpeed: 0
+        moveSpeed: 0
+        coolRdx: 0
+        expRange: 0
+        activeSlot: 0
+        passiveSlot: 0
+        projSize: 0
+        incDur: 0
+        reflDmg: 0
+        projRefl: 0
+        avoid: 0
+        dmgReduction: 0
+        projCount: 0
+        extraGold: 0
+        extraExp: 0
+        extraHeal: 0
+        extraSpasticity: 0
+        reduceSpasticity: 0
+        resistDeath: 0
+        extraSilver: 0
+        incDmg: 0
+      absolute:
+        att: 0
+        hp: 0
+        pdef: 0
+        mdef: 0
+        absorb: 0
+        critRate: 0
+        critDamage: 0
+        attackRange: 0
+        attackSpeed: 0
+        moveSpeed: 0
+        coolRdx: 0
+        expRange: 0
+        activeSlot: 0
+        passiveSlot: 0
+        projSize: 0
+        incDur: 0
+        reflDmg: 0
+        projRefl: 0
+        avoid: 0
+        dmgReduction: 0
+        projCount: 0
+        extraGold: 0
+        extraExp: 0
+        extraHeal: 0
+        extraSpasticity: 0
+        reduceSpasticity: 0
+        resistDeath: 0
+        extraSilver: 0
+        incDmg: 0
+    lDeal:
+      physics:
+        att: 25
+        hp: 0
+        pdef: 0
+        mdef: 0
+        absorb: 0
+        critRate: 0
+        critDamage: 0
+        attackRange: 0
+        attackSpeed: 0
+        moveSpeed: 0
+        coolRdx: 0
+        expRange: 0
+        activeSlot: 0
+        passiveSlot: 0
+        projSize: 0
+        incDur: 0
+        reflDmg: 0
+        projRefl: 0
+        avoid: 0
+        dmgReduction: 0
+        projCount: 0
+        extraGold: 0
+        extraExp: 0
+        extraHeal: 0
+        extraSpasticity: 0
+        reduceSpasticity: 0
+        resistDeath: 0
+        extraSilver: 0
+        incDmg: 0
+      magic:
+        att: 200
+        hp: 0
+        pdef: 0
+        mdef: 0
+        absorb: 0
+        critRate: 0
+        critDamage: 0
+        attackRange: 0
+        attackSpeed: 0
+        moveSpeed: 0
+        coolRdx: 0
+        expRange: 0
+        activeSlot: 0
+        passiveSlot: 0
+        projSize: 0
+        incDur: 0
+        reflDmg: 0
+        projRefl: 0
+        avoid: 0
+        dmgReduction: 0
+        projCount: 0
+        extraGold: 0
+        extraExp: 0
+        extraHeal: 0
+        extraSpasticity: 0
+        reduceSpasticity: 0
+        resistDeath: 0
+        extraSilver: 0
+        incDmg: 0
+      absolute:
+        att: 0
+        hp: 0
+        pdef: 0
+        mdef: 0
+        absorb: 0
+        critRate: 0
+        critDamage: 0
+        attackRange: 0
+        attackSpeed: 0
+        moveSpeed: 0
+        coolRdx: 0
+        expRange: 0
+        activeSlot: 0
+        passiveSlot: 0
+        projSize: 0
+        incDur: 0
+        reflDmg: 0
+        projRefl: 0
+        avoid: 0
+        dmgReduction: 0
+        projCount: 0
+        extraGold: 0
+        extraExp: 0
+        extraHeal: 0
+        extraSpasticity: 0
+        reduceSpasticity: 0
+        resistDeath: 0
+        extraSilver: 0
+        incDmg: 0
+    variable:
+      projectileCount: 1
+      projectileAngle: 0
+      count: 1
+      term: 0
+      chain: 0
+      chainCount: 0
+      chainRange: 0
+      conditionDuration: 0
+      spasticity: 0
+    lVariable:
+      projectileCount: 0
+      projectileAngle: 0
+      count: 0
+      term: 0
+      chain: 0
+      chainCount: 0
+      chainRange: 0
+      conditionDuration: 0
+      spasticity: 0
+    condition:
+      infoKey: 
+      level: 0
+      duration: 0
+  nextActive: []
+  relatedPassive:
+  - {fileID: 11400000, guid: 79a2fe72690021c46817bfa9bd365b30, type: 2}

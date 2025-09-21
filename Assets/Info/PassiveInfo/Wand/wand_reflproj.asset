@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2f56d55056c21754490fc20636445074, type: 3}
+  m_Name: wand_reflproj
+  m_EditorClassIdentifier: 
+  no: 21
+  grade: 4
+  weaponType: 5
+  user: 0
+  icon: {fileID: 21300000, guid: 2cd2aacb9ee8f9546bb9a86d1b572b7c, type: 3}
+  addition: 1
+  stat:
+    att: 0
+    hp: 0
+    pdef: 0
+    mdef: 0
+    absorb: 0
+    critRate: 0
+    critDamage: 0
+    attackRange: 0
+    attackSpeed: 0
+    moveSpeed: 0
+    coolRdx: 0
+    expRange: 0
+    activeSlot: 0
+    passiveSlot: 0
+    projSize: 0
+    incDur: 0
+    reflDmg: 0
+    projRefl: 0.05
+    avoid: 0
+    dmgReduction: 0
+    projCount: 0
+    extraGold: 0
+    extraExp: 0
+    extraHeal: 0
+    extraSpasticity: 0
+    reduceSpasticity: 0
+    resistDeath: 0
+    extraSilver: 0
+    incDmg: 0
+    hpRecovery: 0
+  maxLevel: 3
+  relatedActive:
+  - {fileID: 11400000, guid: 4be42ef352901ab478bf6888e170ca2a, type: 2}
+  level: 0

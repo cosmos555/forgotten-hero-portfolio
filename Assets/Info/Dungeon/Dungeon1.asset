@@ -1,0 +1,617 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 73b047e3bd38e9f42974171265107ca3, type: 3}
+  m_Name: Dungeon1
+  m_EditorClassIdentifier: 
+  no: 0
+  image: {fileID: 0}
+  maps:
+  - {fileID: 3923350192012805971, guid: 371e2641ae2c3dc42bd9dd5260263e1c, type: 3}
+  - {fileID: 3923350192012805971, guid: d09be71362030ec43bc917217a34862b, type: 3}
+  - {fileID: 3923350192012805971, guid: f2ca568890491b244a6c182c7fb305ab, type: 3}
+  monster:
+  - {fileID: 2217449801092445253, guid: a8150af3b28250a4196e6d1dd01ebd66, type: 3}
+  - {fileID: 2217449801092445253, guid: a84c63ac8e20d704aae8fd37333f8913, type: 3}
+  - {fileID: 2217449801092445253, guid: 021b6ef03c2dd3845a1706a8a42268c2, type: 3}
+  - {fileID: 2217449801092445253, guid: 740728dd7f5dc684f9ccbfc85a51759c, type: 3}
+  - {fileID: 2217449801092445253, guid: 886c887c0dc4fc64ca971cfd7ccb5006, type: 3}
+  - {fileID: 2217449801092445253, guid: bb2f83b57471c7846b137a57f4ac5cbe, type: 3}
+  - {fileID: 2217449801092445253, guid: 0f3f64109b8425a44ac30f905804bc7e, type: 3}
+  middleBoss:
+  - name: GoblinBoss
+    rate: 0.5
+  - name: GoblinBoss2
+    rate: 0.5
+  level: 1
+  rooms:
+  - rate:
+      att: 0
+      hp: 5
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters: []
+    count: 0
+  - rate:
+      att: 0
+      hp: 5
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters:
+    - name: Goblin1
+      rate: 0.7
+    - name: Fairy_MR
+      rate: 0.3
+    count: 3
+  - rate:
+      att: 0.2
+      hp: 6
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters:
+    - name: Goblin1
+      rate: 0.7
+    - name: Fairy_MR
+      rate: 0.3
+    count: 3
+  - rate:
+      att: 0.4
+      hp: 7
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters:
+    - name: Goblin1
+      rate: 0.6
+    - name: Fairy_MR
+      rate: 0.2
+    - name: Bat
+      rate: 0.2
+    count: 3
+  - rate:
+      att: 0.6
+      hp: 8
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters:
+    - name: Goblin1
+      rate: 0.6
+    - name: Fairy_MR
+      rate: 0.2
+    - name: Bat
+      rate: 0.2
+    count: 3
+  - rate:
+      att: 0.8
+      hp: 9
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters:
+    - name: Goblin1
+      rate: 0.6
+    - name: Fairy_MR
+      rate: 0.2
+    - name: Bat
+      rate: 0.2
+    count: 3
+  - rate:
+      att: 1
+      hp: 11
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters:
+    - name: Goblin1
+      rate: 0.6
+    - name: Fairy_MR
+      rate: 0.2
+    - name: Bat
+      rate: 0.2
+    count: 3
+  - rate:
+      att: 1.2
+      hp: 13
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters:
+    - name: Goblin1
+      rate: 0.6
+    - name: Fairy_MR
+      rate: 0.2
+    - name: Bat
+      rate: 0.2
+    count: 3
+  - rate:
+      att: 1.4
+      hp: 15
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters:
+    - name: Goblin1
+      rate: 0.6
+    - name: Fairy_MR
+      rate: 0.2
+    - name: Bat
+      rate: 0.2
+    count: 3
+  - rate:
+      att: 1.6
+      hp: 17
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters:
+    - name: Goblin1
+      rate: 0.4
+    - name: Fairy_MR
+      rate: 0.2
+    - name: Bat
+      rate: 0.2
+    - name: Golem
+      rate: 0.2
+    count: 3
+  - rate:
+      att: 1.8
+      hp: 20
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters:
+    - name: Goblin1
+      rate: 0.4
+    - name: Fairy_MR
+      rate: 0.2
+    - name: Bat
+      rate: 0.2
+    - name: Golem
+      rate: 0.2
+    count: 3
+  - rate:
+      att: 2
+      hp: 23
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters:
+    - name: Goblin1
+      rate: 0.4
+    - name: Fairy_MR
+      rate: 0.2
+    - name: Bat
+      rate: 0.2
+    - name: Golem
+      rate: 0.2
+    count: 3
+  - rate:
+      att: 2.2
+      hp: 26
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters:
+    - name: Goblin1
+      rate: 0.4
+    - name: Fairy_MR
+      rate: 0.2
+    - name: Bat
+      rate: 0.2
+    - name: Golem
+      rate: 0.2
+    count: 3
+  - rate:
+      att: 2.4
+      hp: 29
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters:
+    - name: Goblin1
+      rate: 0.4
+    - name: Fairy_MR
+      rate: 0.2
+    - name: Bat
+      rate: 0.2
+    - name: Golem
+      rate: 0.2
+    count: 3
+  - rate:
+      att: 2.6
+      hp: 32
+      pdef: 0
+      mdef: 0
+      absorb: 0
+      critRate: 0
+      critDamage: 0
+      attackRange: 0
+      attackSpeed: 0
+      moveSpeed: 0
+      coolRdx: 0
+      expRange: 0
+      activeSlot: 0
+      passiveSlot: 0
+      projSize: 0
+      incDur: 0
+      reflDmg: 0
+      projRefl: 0
+      avoid: 0
+      dmgReduction: 0
+      projCount: 0
+      extraGold: 0
+      extraExp: 0
+      extraHeal: 0
+      extraSpasticity: 0
+      reduceSpasticity: 0
+      resistDeath: 0
+      extraSilver: 0
+      incDmg: 0
+      hpRecovery: 0
+    monsters:
+    - name: zWolf
+      rate: 1
+    count: 1
+  nextStage: {fileID: 11400000, guid: 54c2b81a246cf85458d8905a33ff3a9a, type: 2}

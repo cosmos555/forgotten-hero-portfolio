@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2eecdcb6d712832489d51b874aa933b3, type: 3}
+  m_Name: InGameLevelupGold
+  m_EditorClassIdentifier: 
+  no: 0
+  grade: 0
+  icon: {fileID: 21300000, guid: d5b78205e37fe4e289650200c415eb6e, type: 3}
+  stuff:
+  - wealth:
+      exp: 0
+      gold: 100
+      dia: 0
+      meat: 0
+      rune: 0
+      box0: 0
+      box1: 0
+      box2: 0
+      box3: 0
+      box4: 0
+      whet: 0
+    equipment:
+      infoKey: 
+      grade: 0
+      level: 0
+      quality: 0
+      flag: 0
